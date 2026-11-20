@@ -21,6 +21,7 @@ public class MovimentacaoJogador : MonoBehaviour
     [SerializeField] private float jumpBufferingTempo;
     [SerializeField] private float coyoteTime;
     [SerializeField] private float forçaPulo;
+    [SerializeField] private float multiplicadorPuloCurto;
 
     private Vector3 velocidadeMovimento = new();
     private Vector3 smoothDampVelocidade = new();
@@ -28,6 +29,7 @@ public class MovimentacaoJogador : MonoBehaviour
     private float coyoteTimeAtual;
     private float jumpBufferingAtual;
     private bool jaPulou;
+    private bool puloCurto;
 
     private void Awake()
     {
@@ -66,6 +68,7 @@ public class MovimentacaoJogador : MonoBehaviour
         {
             jaPulou = false;
             coyoteTimeAtual = coyoteTime;
+            puloCurto = false;
 
             if (!rampaMuitoIngreme)
             {
@@ -80,6 +83,22 @@ public class MovimentacaoJogador : MonoBehaviour
         else
         {
             velocidadeVertical += -gravidade * Time.deltaTime;
+
+            if (velocidadeVertical > 0)
+            {
+                if (inputPular.WasReleasedThisFrame())
+                {
+                    puloCurto = true;
+                }
+
+                if (jaPulou && puloCurto)
+                {
+                    velocidadeVertical += -gravidade * multiplicadorPuloCurto * Time.deltaTime;
+
+                    Debug.Log("Aplicando pulo curto");
+                }
+            }
+            
             coyoteTimeAtual = Mathf.Clamp(coyoteTimeAtual - Time.deltaTime, 0, coyoteTime);
         }
 

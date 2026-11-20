@@ -1977,6 +1977,7 @@ MonoBehaviour:
   jumpBufferingTempo: 0.075
   coyoteTime: 0.075
   "for\xE7aPulo": 7
+  multiplicadorPuloCurto: 2
 --- !u!114 &898951563
 MonoBehaviour:
   m_ObjectHideFlags: 0
