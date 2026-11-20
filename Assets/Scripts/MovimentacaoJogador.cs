@@ -94,8 +94,6 @@ public class MovimentacaoJogador : MonoBehaviour
                 if (jaPulou && puloCurto)
                 {
                     velocidadeVertical += -gravidade * multiplicadorPuloCurto * Time.deltaTime;
-
-                    Debug.Log("Aplicando pulo curto");
                 }
             }
             
