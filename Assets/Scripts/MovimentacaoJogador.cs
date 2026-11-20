@@ -83,10 +83,20 @@ public class MovimentacaoJogador : MonoBehaviour
             coyoteTimeAtual = Mathf.Clamp(coyoteTimeAtual - Time.deltaTime, 0, coyoteTime);
         }
 
-        if (!jaPulou && inputPular.WasPressedThisFrame() && (coyoteTimeAtual > 0))
+        if (inputPular.WasPressedThisFrame())
         {
-            velocidadeVertical = forçaPulo;
+            jumpBufferingAtual = jumpBufferingTempo;
+        }
+        else
+        {
+            jumpBufferingAtual = Mathf.Clamp(jumpBufferingAtual - Time.deltaTime, 0, jumpBufferingTempo);
+        }
+
+        if (!jaPulou && (jumpBufferingAtual > 0) && (coyoteTimeAtual > 0))
+        {
             jaPulou = true;
+            velocidadeVertical = forçaPulo;
+            jumpBufferingAtual = 0;            
         }
 
         velocidadeVertical = Mathf.Clamp(velocidadeVertical, -velocidadeTerminal, velocidadeTerminal + forçaPulo);

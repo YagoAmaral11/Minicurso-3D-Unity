@@ -1974,7 +1974,7 @@ MonoBehaviour:
   velocidadeTerminal: 30
   velocidadeQuedaRampa: 15
   "suaviza\xE7\xE3oRota\xE7\xE3oPersonagem": 10
-  jumpBufferingTempo: 0
+  jumpBufferingTempo: 0.075
   coyoteTime: 0.075
   "for\xE7aPulo": 7
 --- !u!114 &898951563
