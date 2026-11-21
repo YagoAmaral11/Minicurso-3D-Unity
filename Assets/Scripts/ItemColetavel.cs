@@ -49,7 +49,7 @@ public class ItemColetavel : MonoBehaviour
 
     private void ColetarCoração(GameObject jogador)
     {
-        // TODO: Curar jogador
+        jogador.GetComponent<SistemaDeVida>().Curar(35f);
     }
 
     public enum TipoItem

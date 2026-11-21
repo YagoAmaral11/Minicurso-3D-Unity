@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7813939222853787767}
   - component: {fileID: 8801633709250017097}
   - component: {fileID: 673970133426894892}
+  - component: {fileID: 9154760136254228496}
   m_Layer: 0
   m_Name: "ItemColet\xE1vel"
   m_TagString: Untagged
@@ -65,6 +66,27 @@ MonoBehaviour:
   tipo: 0
   "cora\xE7\xE3o": {fileID: 4765506194462923278}
   moeda: {fileID: 8046510051339211364}
+--- !u!65 &9154760136254228496
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5994973711962827253}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 2, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &5684408541258966879
 PrefabInstance:
   m_ObjectHideFlags: 0

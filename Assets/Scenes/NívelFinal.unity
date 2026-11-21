@@ -774,6 +774,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ControladorDeInterface
   objetoBarraDeVidaRectTransform: {fileID: 284323674}
   barraVidaPersonagemRectTransform: {fileID: 494840237}
+  sistemaVidaJogador: {fileID: 6500386565527401286}
   "barraVidaVelocidadeAnima\xE7\xE3o": 10
 --- !u!1 &284323673
 GameObject:
@@ -3507,6 +3508,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1686021177305034388, guid: ebee340de387f334f9ac44e044abd8fb, type: 3}
   m_PrefabInstance: {fileID: 1625673373}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1737298920
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5994973711962827253, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_Name
+      value: "ItemColet\xE1vel"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.62
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -10.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813939222853787767, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 52720831120071149a7bdb56e49a5a03, type: 3}
 --- !u!1001 &1750498704
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4081,6 +4139,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DadosJogador
   InimigosMortos: 0
   MoedasColetadas: 0
+--- !u!114 &6500386565527401286 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3208867662630100588, guid: 40122823bf5329746ad39af25139c66e, type: 3}
+  m_PrefabInstance: {fileID: 6500386565527401283}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6500386565527401284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23dd9734d2c789649ad21504dcc0bf9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaDeVida
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4093,3 +4162,4 @@ SceneRoots:
   - {fileID: 197587000}
   - {fileID: 1538757994}
   - {fileID: 1591943653}
+  - {fileID: 1737298920}
