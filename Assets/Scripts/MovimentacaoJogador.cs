@@ -1,3 +1,4 @@
+using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -9,6 +10,7 @@ public class MovimentacaoJogador : MonoBehaviour
     private InputAction inputCorrer;
     [SerializeField] private CharacterController controller;    
     [SerializeField] private CinemachineOrbitalFollow cameraOrbitalFollow;
+    [SerializeField] private Animator anim;
 
     [SerializeField] private float rapidezMovimentoBase;
     [SerializeField] private float rapidezCorridaMultiplicador;
@@ -131,7 +133,11 @@ public class MovimentacaoJogador : MonoBehaviour
             transform.rotation = Quaternion.Slerp(transform.rotation, rotacaoPersonagem, suavizaçãoRotaçãoPersonagem * Time.deltaTime);
         }        
 
-        controller.Move(velocidadeFinal * Time.deltaTime);        
+        controller.Move(velocidadeFinal * Time.deltaTime);
+
+        anim.SetFloat("VelH", velocidadeMovimento.magnitude, 0.1f, Time.deltaTime);
+        anim.SetFloat("VelV", velocidadeVertical, 0.1f, Time.deltaTime);
+        anim.SetBool("NoChao", noChao);
     }
 
     private RaycastHit? GroundCheck()
