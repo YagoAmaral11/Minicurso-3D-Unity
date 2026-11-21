@@ -9,9 +9,7 @@ public class SistemaDeVida : MonoBehaviour
     public float VidaMaxima => vidaMaxima;
     public float PorcentagemVida => vidaMaxima > 0f ? VidaAtual / vidaMaxima : 0f;
     public bool EstaMorto { get; private set; }
-
-    // A HUD (do jogador ou do inimigo) só precisa escutar este evento:
-    // Ex: barraDeVida.fillAmount = atual / maxima;
+    
     public event Action<float, float> OnVidaAlterada;
     public event Action OnDanoRecebido;
     public event Action OnMorrer;

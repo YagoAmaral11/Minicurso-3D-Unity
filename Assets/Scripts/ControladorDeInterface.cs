@@ -6,6 +6,7 @@ public class ControladorDeInterface : MonoBehaviour
 {
     [SerializeField] RectTransform objetoBarraDeVidaRectTransform;
     [SerializeField] RectTransform barraVidaPersonagemRectTransform;
+    [SerializeField] SistemaDeVida sistemaVidaJogador;
     
     [SerializeField] float barraVidaVelocidadeAnimação;
 
@@ -29,17 +30,9 @@ public class ControladorDeInterface : MonoBehaviour
         barraVidaPersonagemRectTransform.offsetMax = new Vector2(novoRight, barraVidaPersonagemRectTransform.offsetMax.y);
     }
 
-    private float CalcularAtualizaçãoVida()
-    {        
-        // Puxar do Script de vida a vida do personagem
-        return 0;
-    }
+    private float CalcularAtualizaçãoVida() => sistemaVidaJogador.VidaAtual;
 
-    private float CalcularVidaMaximaJogador()
-    {
-        // Puxar do Script de vida a vida máxima do personagem
-        return 0;
-    }
+    private float CalcularVidaMaximaJogador() => sistemaVidaJogador.VidaMaxima;    
     
 
 }
