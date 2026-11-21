@@ -287,6 +287,8 @@ public class InimigoIA : MonoBehaviour
         if (animator != null)
             animator.SetTrigger("Morrer");
 
+        dadosJogador ??= FindAnyObjectByType<DadosJogador>();
+
         dadosJogador.InimigosMortos++;
 
         GameObject objetoParaDestruir = transform.parent != null ? transform.parent.gameObject : gameObject;
