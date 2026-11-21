@@ -3,6 +3,7 @@ using UnityEngine;
 public class ItemColetavel : MonoBehaviour
 {
     [SerializeField] TipoItem tipo;
+    public TipoItem Tipo => tipo;
 
     [SerializeField] GameObject coração;
     [SerializeField] GameObject moeda;

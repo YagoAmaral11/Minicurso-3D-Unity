@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -7,7 +8,12 @@ public class ControladorDeInterface : MonoBehaviour
     [SerializeField] RectTransform objetoBarraDeVidaRectTransform;
     [SerializeField] RectTransform barraVidaPersonagemRectTransform;
     [SerializeField] SistemaDeVida sistemaVidaJogador;
-    
+    [SerializeField] TextMeshProUGUI textoContadorMoedas;
+    [SerializeField] TextMeshProUGUI textoContadorInimigosMortos;
+
+    [SerializeField] DadosJogador dadosJogador;
+    [SerializeField] GestorNivel gestorNivel;
+
     [SerializeField] float barraVidaVelocidadeAnimação;
 
     private float barraVida_ultimaAtt;    
@@ -16,6 +22,7 @@ public class ControladorDeInterface : MonoBehaviour
     void Update()
     {
         AtualizarBarraDeVida();
+        AtualizarContadores();
     }
 
     private void AtualizarBarraDeVida()
@@ -28,6 +35,12 @@ public class ControladorDeInterface : MonoBehaviour
         float larguraTotal = objetoBarraDeVidaRectTransform.rect.width;         
         float novoRight = Mathf.Lerp(-larguraTotal, 0f, porcentagemVida);        
         barraVidaPersonagemRectTransform.offsetMax = new Vector2(novoRight, barraVidaPersonagemRectTransform.offsetMax.y);
+    }
+
+    private void AtualizarContadores()
+    {
+        textoContadorInimigosMortos.text = $"{dadosJogador.InimigosMortos}/{gestorNivel.QuantiaInimigos}";
+        textoContadorMoedas.text = $"{dadosJogador.MoedasColetadas}/{gestorNivel.QuantiaMoedas}";
     }
 
     private float CalcularAtualizaçãoVida() => sistemaVidaJogador.VidaAtual;
