@@ -112,6 +112,90 @@ PrefabInstance:
       propertyPath: m_Name
       value: Inimigo 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: audioSource
+      value: 
+      objectReference: {fileID: 9133335569284618472}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: sonsPassos.Array.size
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 6d3ed360eae20dc4eb5dbb3ffba038b4, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: f2d7c7c69d1cc514880df70fe8db7dbe, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: ff44af4d6754cfc4eb1726409cbb800b, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7ecfbd0bc2656e24ba927115e40708f5, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 449624e6780dfda4b9ef6d156fa12662, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[5]'
+      value: 
+      objectReference: {fileID: 8300000, guid: dc06f0d8d42e8c54395bfdc78351c293, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[6]'
+      value: 
+      objectReference: {fileID: 8300000, guid: bacb0db45ca20ce479785e26e40f73ce, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[7]'
+      value: 
+      objectReference: {fileID: 8300000, guid: bccf4de13d5a3474d99edf1e0b14a804, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[8]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 33c5841c63654e849a533acc07f583d0, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[9]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 3279a50c3f348714ba0433b67859d6a5, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[10]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 900a630bd3b7975438b4c1b03dc23af0, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[11]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 4fa6181f2bea0c44691dc42ece6b8a8e, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[12]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 8e2c440c4048d9e4d8cfc2a0c8a10421, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[13]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 24b77be6d254a3348b0a5eb7144e5e72, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[14]'
+      value: 
+      objectReference: {fileID: 8300000, guid: fb73a9f96a6451d47a748eda981faa93, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[15]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7c62efcfcc7eda348850e8ff90104cec, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[16]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 79f03255d90af5a4ca96f83ca37f1f3f, type: 3}
+    - target: {fileID: 1575018144710773409, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: 'sonsPassos.Array.data[17]'
+      value: 
+      objectReference: {fileID: 8300000, guid: f1d3ecab47a1ae340bf4b763c375dd16, type: 3}
+    - target: {fileID: 5546519743424029203, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 640cd0f42446cb948a2413fd4fa41d2c, type: 2}
     - target: {fileID: 8611832163323960161, guid: 4b17530ececc1974184294867956b4e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -163,8 +247,113 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1248286726413574867, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9133335569284618472}
   m_SourcePrefab: {fileID: 100100000, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+--- !u!1 &4231751554027245135 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1248286726413574867, guid: 4b17530ececc1974184294867956b4e7, type: 3}
+  m_PrefabInstance: {fileID: 3164057704443882652}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &9133335569284618472
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4231751554027245135}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.05
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 50
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &6659594656118110205 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8611832163323960161, guid: 4b17530ececc1974184294867956b4e7, type: 3}

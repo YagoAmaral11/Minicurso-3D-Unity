@@ -12,8 +12,10 @@ GameObject:
   - component: {fileID: 2970711031289161392}
   - component: {fileID: 7728422516223672078}
   - component: {fileID: 1749766474612979785}
+  - component: {fileID: 5977030634172609440}
   - component: {fileID: 7666935832182797257}
   - component: {fileID: 8300678764384805508}
+  - component: {fileID: 3208867662630100588}
   m_Layer: 0
   m_Name: Jogador
   m_TagString: Player
@@ -119,6 +121,24 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5977030634172609440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675554006328037382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d178d5a69e38ea24f8dc7b1705235b72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CombateJogador
+  anim: {fileID: 8385938376054809784}
+  arma: {fileID: 6258941502521851063}
+  actionAtaque1: Attack
+  actionAtaque2: Attack2
+  cooldownAtaque1: 0.6
+  cooldownAtaque2: 1
 --- !u!114 &7666935832182797257
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158,6 +178,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8570bfbbe592c774ea29247c1b385948, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControleCamera
+--- !u!114 &3208867662630100588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675554006328037382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23dd9734d2c789649ad21504dcc0bf9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaDeVida
+  vidaMaxima: 100
 --- !u!1001 &7084380378468397476
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -173,6 +206,14 @@ PrefabInstance:
     - target: {fileID: 1552941584600887428, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3786678781328526611, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
+      propertyPath: dano
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 3786678781328526611, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
+      propertyPath: tagAlvo
+      value: Inimigo
       objectReference: {fileID: 0}
     - target: {fileID: 4364492061163181010, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
       propertyPath: m_IsActive
@@ -233,13 +274,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5448208306621814236, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 2707471411953039376}
   m_SourcePrefab: {fileID: 100100000, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
 --- !u!4 &2486262221054541506 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4670299034734743398, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
   m_PrefabInstance: {fileID: 7084380378468397476}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3011548044674835576 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5448208306621814236, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
+  m_PrefabInstance: {fileID: 7084380378468397476}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2707471411953039376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3011548044674835576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c024d44084594742923e4dc2ecef6c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EventosAnimacaoJogador
+--- !u!114 &6258941502521851063 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3786678781328526611, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}
+  m_PrefabInstance: {fileID: 7084380378468397476}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 583ac798d7e8205498f2c3e2fb3822b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaDano
 --- !u!95 &8385938376054809784 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1598796485683254556, guid: 4db6582d64e8a374ebac579b9bc6d595, type: 3}

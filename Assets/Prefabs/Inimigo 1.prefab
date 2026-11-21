@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 8611832163323960161}
   - component: {fileID: 2970711031289161392}
   - component: {fileID: 7728422516223672078}
+  - component: {fileID: 7564030011359434920}
+  - component: {fileID: 2668607986857449611}
   - component: {fileID: 3062241000813280773}
   - component: {fileID: 8248849881448346358}
   m_Layer: 0
@@ -94,6 +96,40 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &7564030011359434920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675554006328037382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4279422b104a4994abf900b21f7a0a01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InimigoIA
+  animator: {fileID: 5546519743424029203}
+  arma: {fileID: 582342122294436696}
+  usarPatrulha: 0
+  raioPatrulha: 6
+  tempoEsperaMin: 1.5
+  tempoEsperaMax: 3.5
+  quantidadeAtaques: 2
+  velocidadeRotacao: 8
+  tempoEntreAtaques: 3
+--- !u!114 &2668607986857449611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675554006328037382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23dd9734d2c789649ad21504dcc0bf9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaDeVida
+  vidaMaxima: 100
 --- !u!195 &3062241000813280773
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -364,10 +400,65 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1846530523549185644, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8548457668319503824}
+    - targetCorrespondingSourceObject: {fileID: 1846530523549185644, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1575018144710773409}
   m_SourcePrefab: {fileID: 100100000, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+--- !u!114 &582342122294436696 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 64768383911770087, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+  m_PrefabInstance: {fileID: 644858706355803327}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 583ac798d7e8205498f2c3e2fb3822b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaDano
+--- !u!1 &1248286726413574867 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1846530523549185644, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+  m_PrefabInstance: {fileID: 644858706355803327}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8548457668319503824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248286726413574867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a971fc8aa78cb442bf522f8a8bc54df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EventosAnimacaoInimigo
+--- !u!114 &1575018144710773409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1248286726413574867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ceadcf9cfc15844783d1eb5b77b363f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SomPassos
+  audioSource: {fileID: 0}
+  sonsPassos: []
+  pitchMinimo: 0.9
+  pitchMaximo: 1.1
 --- !u!4 &1880567877644793961 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1363430800198003926, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
+  m_PrefabInstance: {fileID: 644858706355803327}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &5546519743424029203 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4903238853719832236, guid: 23f907c94ad92894495c02b43a563c6f, type: 3}
   m_PrefabInstance: {fileID: 644858706355803327}
   m_PrefabAsset: {fileID: 0}
