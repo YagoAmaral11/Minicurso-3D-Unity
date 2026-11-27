@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -16,6 +17,12 @@ public class ControladorDeInterface : MonoBehaviour
 
     [SerializeField] float barraVidaVelocidadeAnimação;
 
+    [SerializeField] GameObject GameOver;
+    [SerializeField] CanvasGroup GameOverCG;
+    [SerializeField] GameObject Victory;
+    [SerializeField] CanvasGroup VictoryCG;
+    [SerializeField] GameObject gui;
+
     private float barraVida_ultimaAtt;    
     private float barraVida_alvo;    
     
@@ -24,6 +31,7 @@ public class ControladorDeInterface : MonoBehaviour
         AtualizarBarraDeVida();
         AtualizarContadores();
     }
+
 
     private void AtualizarBarraDeVida()
     {
@@ -43,9 +51,37 @@ public class ControladorDeInterface : MonoBehaviour
         textoContadorMoedas.text = $"{dadosJogador.MoedasColetadas}/{gestorNivel.QuantiaMoedas}";
     }
 
-    private float CalcularAtualizaçãoVida() => sistemaVidaJogador.VidaAtual;
 
+    public void ExibirGameOver()
+    {
+        gui.SetActive(false);
+        GameOverCG.alpha = 0;
+        GameOver.SetActive(true);
+        StartCoroutine(ExibirCGCoroutine(GameOverCG));        
+    }
+
+    public void ExibirVitória()
+    {
+        gui.SetActive(false);
+        VictoryCG.alpha = 0;
+        Victory.SetActive(true);
+        StartCoroutine(ExibirCGCoroutine(VictoryCG));
+    }
+
+    private IEnumerator ExibirCGCoroutine(CanvasGroup paraFadeIn)
+    {
+        while (paraFadeIn.alpha < 1)
+        {
+            paraFadeIn.alpha = Mathf.Clamp(paraFadeIn.alpha + Time.deltaTime * 0.3f, 0, 1);
+            yield return null;
+        }
+
+        Cursor.lockState = CursorLockMode.Confined;
+        Cursor.visible = true;
+    }
+
+
+    private float CalcularAtualizaçãoVida() => sistemaVidaJogador.VidaAtual;
     private float CalcularVidaMaximaJogador() => sistemaVidaJogador.VidaMaxima;    
     
-
 }

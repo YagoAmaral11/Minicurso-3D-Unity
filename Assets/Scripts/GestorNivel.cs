@@ -1,8 +1,11 @@
 using System.Linq;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GestorNivel : MonoBehaviour
 {
+    [SerializeField] ControladorDeInterface controladorDeInterface;
+
     public int QuantiaInimigos {  get; private set; }
     public int QuantiaMoedas { get; private set; }
 
@@ -47,7 +50,8 @@ public class GestorNivel : MonoBehaviour
             return;
 
         jaGameOver = true;
-        Debug.Log("Game Over");
+
+        controladorDeInterface.ExibirGameOver();        
     }
 
     private void Vitoria()
@@ -56,7 +60,18 @@ public class GestorNivel : MonoBehaviour
             return;
 
         jaVitoria = true;
-        Debug.Log("Vitória");
+
+        controladorDeInterface.ExibirVitória();
+    }
+
+    public void ReiniciarNivel()
+    {
+        SceneManager.LoadScene("Scenes/NívelFinal");
+    }
+
+    public void SairJogo()
+    {
+        Application.Quit(0);
     }
 
 }
