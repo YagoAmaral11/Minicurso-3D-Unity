@@ -53,7 +53,20 @@ PrefabInstance:
       value: PT_Lowpoly_Armors_Female_Moduar_Free
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 1189657849298211450, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -3589745539985322771, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: 8109552181435458988, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: 4253057668077659286, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -7217257380083657579, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: 8878081279627093880, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -1873836621513536576, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -7118080254037369929, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -4459719364107087936, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -4383032317574727502, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: 9124724355098482953, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: -6281030704355013613, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
+    - {fileID: 1635214788383874867, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0cc5e7d23b6879a4d8b3644f02cd8430, type: 3}
