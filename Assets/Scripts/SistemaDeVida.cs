@@ -37,4 +37,12 @@ public class SistemaDeVida : MonoBehaviour
             OnDanoRecebido?.Invoke();
         }
     }
+
+    public void Curar(float quantidade)
+    {
+        if (EstaMorto || quantidade <= 0f) return;
+
+        VidaAtual = Mathf.Clamp(VidaAtual + quantidade, 0f, vidaMaxima);
+        OnVidaAlterada?.Invoke(VidaAtual, vidaMaxima);
+    }
 }

@@ -8,6 +8,7 @@ public class InimigoIA : MonoBehaviour
     [Header("Referências")]
     [SerializeField] private Animator animator;
     [SerializeField] private ArmaDano arma; // Arraste a espada/arma do inimigo aqui
+    [SerializeField] DadosJogador dadosJogador;
 
     [Header("Patrulha Aleatória")]
     [SerializeField] private bool usarPatrulha = false; // Marque nos inimigos que patrulham
@@ -285,6 +286,10 @@ public class InimigoIA : MonoBehaviour
 
         if (animator != null)
             animator.SetTrigger("Morrer");
+
+        dadosJogador ??= FindAnyObjectByType<DadosJogador>();
+
+        dadosJogador.InimigosMortos++;
 
         GameObject objetoParaDestruir = transform.parent != null ? transform.parent.gameObject : gameObject;
         Destroy(objetoParaDestruir, 3f);
